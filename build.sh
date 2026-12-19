@@ -26,7 +26,7 @@ javac -encoding UTF-8 -g:none -source 8 -target 8 -Xlint:-options -bootclasspath
 test -s "$build/classes/app/weatherfrog/MainActivity.class"
 jar cf "$build/code.jar" -C "$build/classes" .
 "$tools/d8" --release --min-api 26 --lib "$android" --output "$build/dex" "$build/code.jar"
-(cd "$build/dex" && zip -q -0 ../app.apk classes.dex)
+(cd "$build/dex" && zip -X -q -0 ../app.apk classes.dex)
 "$tools/zipalign" -p 4 "$build/app.apk" "$build/aligned.apk"
 signing="${WEATHER_FROG_SIGNING_DIR:-$HOME/.android/weather-frog-release}"
 (

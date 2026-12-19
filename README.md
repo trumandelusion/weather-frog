@@ -12,7 +12,7 @@ I made Weather Frog for fun to bring back Froggy and the three-tab Google Weathe
 
 ## Install
 
-[Download Weather Frog for Android](https://github.com/trumandelusion/weather-frog/releases/latest/download/Weather-Frog.apk) and open the APK on your phone. The [latest release](https://github.com/trumandelusion/weather-frog/releases/latest) includes a SHA-256 checksum.
+[Download Weather Frog 1.2 for Android](https://github.com/trumandelusion/weather-frog/raw/refs/tags/v1.2/dist/Weather-Frog.apk) and open the APK on your phone. You can verify the download with the [SHA-256 checksum](https://github.com/trumandelusion/weather-frog/blob/v1.2/dist/Weather-Frog.apk.sha256).
 
 Version 1.2 installs over 1.0 and 1.1 with the same signing identity. Choose **Update** to keep your places and settings. If Android asks, allow your file manager to install the APK. You can switch this permission off again after installation.
 
