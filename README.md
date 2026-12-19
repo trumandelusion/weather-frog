@@ -1,14 +1,17 @@
 # Weather Frog
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/froggy-still.webp">
+    <img src="docs/froggy.gif" width="600" alt="Froggy chases butterflies, spins a pinwheel, shelters from the rain, skates in the snow and watches a lantern rise at dusk.">
+  </picture>
+</p>
+
 I made Weather Frog for fun to bring back Froggy and the three-tab Google Weather screen from 2021. It runs on Android 8.0 and later, with live forecasts and optional animated weather effects.
 
-**This is an unofficial fan project.** I don’t own the rights to Google Weather, Froggy or the original illustrations. They belong to Google. Google has no involvement in this project.
+The clip above comes from the Weather Frog short film. In the app, rain falls, snow drifts and stars twinkle over the original still illustrations.
 
-<p>
-  <img src="dist/screenshots/1.2/Today.png" width="29%" alt="Froggy with today’s forecast">
-  <img src="dist/screenshots/1.2/Tomorrow.png" width="29%" alt="Tomorrow’s hourly forecast">
-  <img src="dist/screenshots/1.2/Starlight.png" width="29%" alt="Froggy under the stars">
-</p>
+**This is an unofficial fan project.** I don’t own the rights to Google Weather, Froggy or the original illustrations. They belong to Google. Google has no involvement in this project.
 
 ## Install
 
@@ -19,6 +22,12 @@ Version 1.2 installs over 1.0 and 1.1 with the same signing identity. Choose **U
 London is the starting forecast. Tap the search bar to switch towns or select **Use current location** for a one-off approximate fix. After a search, tap **Add** to save the town. You can also do this later from the search screen while that forecast is open. Up to 20 places are kept on your phone in the order you saved them. To remove one, tap **Manage** and then the cross beside its name. Removing a town leaves its forecast open until you choose another place.
 
 ## Use
+
+<p align="center">
+  <img src="dist/screenshots/1.2/Today.png" width="29%" alt="Froggy with today’s forecast">
+  <img src="dist/screenshots/1.2/Tomorrow.png" width="29%" alt="Tomorrow’s hourly forecast">
+  <img src="dist/screenshots/1.2/Starlight.png" width="29%" alt="Froggy under the stars">
+</p>
 
 - Swipe between **Today**, **Tomorrow** and **10 days**. In **10 days**, tap any date to expand its details and two-hourly forecast. Tap again to collapse it.
 - Tapping the illustration leaves it unchanged. The weather and local time determine which scene appears.
